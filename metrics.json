@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "profile_url": "https://scholar.google.com/citations?user=ggyjcXoAAAAJ&hl=en",
-  "citations": 154,
+  "citations": 157,
   "h_index": 7,
   "i10_index": 6,
   "publications": [
@@ -13,18 +13,18 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12180501496426541363"
     },
     {
+      "title": "Time to negotiate Singapore’s meritocracy? Getting ready for the future of work and education",
+      "year": "2024",
+      "citations": 21,
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ggyjcXoAAAAJ&pagesize=100&citation_for_view=ggyjcXoAAAAJ:zYLM7Y9cAGgC",
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=963542136241306177"
+    },
+    {
       "title": "An overview of FRIDA v2.1: a feedback-based, fully coupled, global integrated assessment model of climate and humans",
       "year": "2025",
       "citations": 20,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ggyjcXoAAAAJ&pagesize=100&citation_for_view=ggyjcXoAAAAJ:RHpTSmoSYBkC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9592563219360863538,13779590385894879385,16059690066323191938"
-    },
-    {
-      "title": "Time to negotiate Singapore’s meritocracy? Getting ready for the future of work and education",
-      "year": "2024",
-      "citations": 20,
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ggyjcXoAAAAJ&pagesize=100&citation_for_view=ggyjcXoAAAAJ:zYLM7Y9cAGgC",
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=963542136241306177"
     },
     {
       "title": "Understanding Hydrologic, Human, and Climate System Feedback Loops: Results of a Participatory Modeling Workshop",
@@ -50,7 +50,7 @@
     {
       "title": "An endogenous modelling framework of dietary behavioural change in the fully coupled human-climate FRIDA v2.1 model",
       "year": "2025",
-      "citations": 8,
+      "citations": 9,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ggyjcXoAAAAJ&pagesize=100&citation_for_view=ggyjcXoAAAAJ:j3f4tGmQtD8C",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17140867415322605073,2713084684970408612"
     },
@@ -60,6 +60,13 @@
       "citations": 5,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ggyjcXoAAAAJ&pagesize=100&citation_for_view=ggyjcXoAAAAJ:hMod-77fHWUC",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11936484442612136104,14112559729957415853"
+    },
+    {
+      "title": "Converging perspectives on the processes exacerbating adolescent obesity: an integrative systems approach",
+      "year": "2025",
+      "citations": 4,
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ggyjcXoAAAAJ&pagesize=100&citation_for_view=ggyjcXoAAAAJ:4DMP91E08xMC",
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3743050696078373929,2182519317927354884"
     },
     {
       "title": "Conceptualising an endogenous representation of human behaviour change in a feedback-based, global-scale integrated assessment model",
@@ -74,13 +81,6 @@
       "citations": 4,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ggyjcXoAAAAJ&pagesize=100&citation_for_view=ggyjcXoAAAAJ:M3ejUd6NZC8C",
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11275861038897972756"
-    },
-    {
-      "title": "Converging perspectives on the processes exacerbating adolescent obesity: an integrative systems approach",
-      "year": "2025",
-      "citations": 3,
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ggyjcXoAAAAJ&pagesize=100&citation_for_view=ggyjcXoAAAAJ:4DMP91E08xMC",
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3743050696078373929,2182519317927354884"
     },
     {
       "title": "Queer (In) Human Rights: The (Re) Production of Queer Subjectivity in International Human Rights Discourse",
